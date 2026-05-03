@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "inventory_name": "Ноутбук Dell XPS 15",
+    "description": "Потужний ноутбук з процесором Intel Core i7, 16GB RAM, 512GB SSD, екран 15.6 дюймів 4K",
+    "photo": "/uploads/1.png"
+  },
+  {
+    "id": 2,
+    "inventory_name": "Смартфон Samsung Galaxy S23",
+    "description": "Смартфон з потрійною камерою, 8GB RAM, 256GB пам'яті, екран 6.1 дюймів Dynamic AMOLED",
+    "photo": "/uploads/2.png"
+  },
+  {
+    "id": 3,
+    "inventory_name": "Планшет iPad Air",
+    "description": "Планшет з екраном 10.9 дюймів, чіп M1, 64GB пам'яті, підтримка Apple Pencil",
+    "photo": "/uploads/3.png"
+  },
+  {
+    "id": 4,
+    "inventory_name": "Бездротові навушники Sony WH-1000XM4",
+    "description": "Навушники з шумозаглушенням, 30 годин роботи, Bluetooth 5.0",
+    "photo": "/uploads/4.png"
+  },
+  {
+    "id": 5,
+    "inventory_name": "Ноутбук MacBook Pro 14",
+    "description": "Ноутбук з чіпом M2 Pro, 16GB RAM, 512GB SSD, екран Liquid Retina XDR",
+    "photo": "/uploads/5.png"
+  },
+  {
+    "id": 6,
+    "inventory_name": "Смартфон iPhone 15 Pro",
+    "description": "Смартфон з титановим корпусом, A17 Pro, 256GB, система камер Pro",
+    "photo": "/uploads/6.png"
+  },
+  {
+    "id": 7,
+    "inventory_name": "Планшет Samsung Tab S9",
+    "description": "Планшет з екраном 11 дюймів, 8GB RAM, 128GB пам'яті, S Pen в комплекті",
+    "photo": "/uploads/7.png"
+  },
+  {
+    "id": 8,
+    "inventory_name": "Механічна клавіатура Keychron K2",
+    "description": "Бездротова механічна клавіатура з підсвіткою, перемикачі Gateron",
+    "photo": "/uploads/8.png"
+  },
+  {
+    "id": 9,
+    "inventory_name": "9",
+    "description": "",
+    "photo": null
+  }
+]
